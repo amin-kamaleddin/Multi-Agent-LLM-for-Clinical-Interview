@@ -132,7 +132,7 @@ PORT=8000
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/structured-clinical-interview-agent.git
+git clone https://github.com/amin-kamaleddin/Multi-Agent-LLM-for-Clinical-Interview.git
 cd structured-clinical-interview-agent
 
 # Install Python dependencies
